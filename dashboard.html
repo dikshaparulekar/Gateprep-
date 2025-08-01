@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard - GATEPrep+</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      color: #fff;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .navbar h1 {
+      font-size: 24px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #ffd700;
+    }
+
+    .progress-bar {
+      width: 100%;
+      background-color: #ddd;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 20px;
+      margin-top: 10px;
+    }
+
+    .progress {
+      height: 100%;
+      text-align: right;
+      padding-right: 10px;
+      color: black;
+      font-weight: bold;
+      background: linear-gradient(to right, #00f260, #0575e6);
+    }
+
+    .badge {
+      font-size: 20px;
+      background: gold;
+      color: #333;
+      padding: 10px 20px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <h1>GATEPrep+ Dashboard</h1>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="performance.html">Performance</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 style="text-align:center;">Your Personalized Dashboard</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>🔥 Daily Streak</h3>
+        <p>10 Days</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 50%;">50%</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>📘 Overall Progress</h3>
+        <p>Completed 65% of Syllabus</p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 65%;">65%</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>🏅 Motivation Badge</h3>
+        <div class="badge">Consistent Learner</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
